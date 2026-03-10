@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vhutali Hope Makhadi Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Vhutali Hope Makhadi</h1>
+<p>Student Number: 23023168</p>
+<p>University of Venda</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+I am Vhutali Hope Makhadi, a Computer Science student at the University of Venda.
+I am passionate about Artificial Intelligence, programming, and technology.
+My goal is to build innovative software solutions that can solve real-world problems.
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>C Programming</li>
+<li>Database Management</li>
+<li>Artificial Intelligence Basics</li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="project">
+<h3>File Management System</h3>
+<p>A system created using C programming to manage files and directories.</p>
+</div>
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>A personal portfolio created using HTML, CSS and JavaScript.</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: yourname@email.com</p>
+
+<button onclick="showMessage()">Send Message</button>
+
+</section>
+
+<footer>
+<p>© 2026 Vhutali Hope Makhadi | University of Venda</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+nav{
+background:#34495e;
+text-align:center;
+}
+
+nav a{
+color:white;
+padding:14px 20px;
+display:inline-block;
+text-decoration:none;
+}
+
+nav a:hover{
+background:#2c3e50;
+}
+
+section{
+padding:20px;
+margin:20px;
+background:white;
+border-radius:6px;
+}
+
+.project{
+border-left:5px solid #2c3e50;
+padding-left:10px;
+margin-bottom:15px;
+}
+
+button{
+padding:10px 20px;
+background:#2c3e50;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:10px;
+}
+
+function showMessage()
+{
+alert("Thank you for visiting Vhutali Hope Makhadi's portfolio!");
+}
